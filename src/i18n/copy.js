@@ -1,0 +1,50 @@
+export const copy = {
+ fa:{
+  open:'گشودن دعوت‌نامه',of:'جشن عروسی',time:'ساعت پذیرایی — چهار عصر',address:'چهارراهی میدان هوایی بین‌المللی کابل، افغانستان',mapTitle:'نقشهٔ هوتل قصر ستاره‌ها',photoAlt:'نمای شبانهٔ هوتل قصر ستاره‌ها',musicHint:'برای پخش آهنگ لمس کنید',
+  nav:['داستان ما','برنامه مراسم','مکان','پیام‌های عشق'],invite:'با افتخار شما را به عروسی‌مان دعوت می‌کنیم',date:'نه جدی ۱۴۰۵',
+  hero:'با عشق، شما را به جشن آغاز زندگی مشترک‌مان دعوت می‌کنیم.',discover:'داستان ما را ببینید',storyK:'A LOVE STORY',storyTitle:'داستان ما',
+  storyLead:'دو قلب، یک مسیر و فصلی تازه از زندگی؛ خوشحال می‌شویم این لحظه زیبا را با ما شریک شوید.',together:'با هم، برای همیشه',
+  story:'هر داستان زیبایی با یک لحظه آغاز می‌شود. ما آماده‌ایم فصل تازه‌ای را با عشق، احترام و امید آغاز کنیم. حضور شما این روز را برای ما به‌یادماندنی‌تر می‌سازد.',
+  count:'تا روز عروسی',countSub:'لحظه‌شماری برای دیدار شما',countUnits:['روز','ساعت','دقیقه','ثانیه'],schedule:'برنامه مراسم',scheduleSub:'برای همراهی در لحظه‌های ویژه این روز',
+  events:['پذیرایی مهمانان','شب خینه','مراسم نکاح','صرف طعام','پایان جشن'],venue:'هوتل قصر ستاره‌ها',venueText:'کابل، افغانستان · تالار مجلل عروسی' ,
+  map:'مسیریابی در گوگل مپس',moments:'مودت و رحمت؛ زیباترین پیوند',momentsLead:'زندگی مشترک با مهربانی، احترام و آرامش معنا پیدا می‌کند.',
+  quran:'«و از نشانه‌های او این است که برای شما از جنس خودتان همسرانی آفرید تا در کنار آنان آرامش یابید و میان شما مودت و رحمت قرار داد.»',
+  quranRef:'قرآن کریم، سوره روم، آیه ۲۱',
+  hadith:'«بهترین شما کسی است که برای خانواده‌اش بهترین باشد؛ و من بهترین شما برای خانواده‌ام هستم.»',
+  hadithRef:'پیامبر اکرم ﷺ · جامع ترمذی، حدیث ۳۸۹۵',
+  contact:'با مهر و سپاس',contactText:'برای پرسش‌های مربوط به مراسم، لطفاً با برگزارکننده تماس بگیرید.',
+  music:'پخش آهنگ ما',pause:'توقف آهنگ',footer:'یک آغاز، هزاران خاطره',mapNote:'برای دیدن موقعیت تالار روی نقشه کلیک کنید.'
+ },
+ ps:{
+  open:'بلنه پرانیزئ',of:'د واده جشن',time:'د مېلمستیا وخت — څلور بجې مازدیګر',address:'د کابل نړیوال هوايي ډګر څلورلارې، افغانستان',mapTitle:'د قصر ستاره‌ها هوتل نقشه',photoAlt:'د شپې له خوا د قصر ستاره‌ها هوتل',musicHint:'د سندرې غږولو لپاره کېکاږئ',
+  nav:['زموږ کیسه','د مراسمو مهالوېش','ځای','د مینې پیغامونه'],invite:'تاسو زموږ د واده مراسمو ته رابلل شوي یاست',date:'نهم د جدي ۱۴۰۵',
+  hero:'په مینه، تاسو زموږ د ګډ ژوند د پیل جشن ته رابولو.',discover:'زموږ کیسه وګورئ',storyK:'A LOVE STORY',storyTitle:'زموږ کیسه',
+  storyLead:'دوه زړونه، یوه لار او د ژوند نوی فصل؛ خوښ یو چې دا ښکلې شېبه له تاسو سره شریکه کړو.',together:'یوځای، د تل لپاره',
+  story:'هره ښکلې کیسه له یوې شېبې پیلېږي. موږ چمتو یو چې د مینې، درناوي او هیلې نوی فصل پیل کړو. ستاسو شتون به دا ورځ زموږ لپاره لا نه هېریدونکې کړي.',
+  count:'تر واده پورې',countSub:'ستاسو د لیدو شېبې شمېرو',countUnits:['ورځې','ساعتونه','دقیقې','ثانیې'],schedule:'د مراسمو مهالوېش',scheduleSub:'د دې ځانګړې ورځې د شېبو لپاره',
+  events:['د مېلمنو هرکلی','د نکریزو شپه','د نکاح مراسم','ډوډۍ خوړل','د جشن پای'],venue:'هوتل قصر ستاره‌ها',venueText:'کابل، افغانستان · د واده مجلل تالار',
+  map:'په ګوګل نقشه کې لارښوونې',moments:'مینه او رحمت؛ تر ټولو ښکلی تړون',momentsLead:'ګډ ژوند په مهربانۍ، درناوي او ارامښت ښکلی کېږي.',
+  quran:'«او د هغه له نښو څخه دا ده چې ستاسو لپاره یې ستاسو له جنس څخه جوړې جوړې پیدا کړې، څو ورسره ارام ومومئ، او ستاسو ترمنځ یې مینه او رحمت پیدا کړل.»',
+  quranRef:'قرآن کریم، د روم سورت، ۲۱ آیت',
+  hadith:'«په تاسو کې غوره هغه څوک دی چې له خپلې کورنۍ سره غوره چلند کوي؛ او زه له خپلې کورنۍ سره ستاسو تر ټولو غوره چلند کوونکی یم.»',
+  hadithRef:'رسول الله ﷺ · جامع ترمذي، ۳۸۹۵ حدیث',
+  contact:'په مینه او مننه',contactText:'د مراسمو په اړه د پوښتنو لپاره له تنظیموونکي سره اړیکه ونیسئ.',
+  music:'زموږ سندره غږول',pause:'سندره ودرول',footer:'یو پیل، زرګونه خاطرې',mapNote:'د تالار موقعیت په نقشه کې وګورئ.'
+ },
+ en:{
+  open:'Open the Invitation',of:'THE WEDDING OF',time:'Reception — 4:00 PM',address:'Kabul International Airport Roundabout, Kabul, Afghanistan',mapTitle:'Map of Hotel Qasr Setareha',photoAlt:'Hotel Qasr Setareha (Stars Palace) illuminated at night',musicHint:'Tap to play music',
+  nav:['Our Story','Schedule','Venue','Words of Love'],invite:'YOU ARE INVITED TO OUR WEDDING',date:'December 30, 2026',
+  hero:'With love, we invite you to celebrate the beginning of our life together.',discover:'DISCOVER OUR STORY',storyK:'A LOVE STORY',storyTitle:'Our Story',
+  storyLead:'Two hearts, one path, and a beautiful new chapter. We would love to share this special moment with you.',together:'Together, forever',
+  story:'Every beautiful story begins with a moment. We are ready to begin a new chapter filled with love, respect, and hope. Your presence will make this day even more memorable.',
+  count:'Counting down to our day',countSub:'We cannot wait to celebrate with you',countUnits:['DAYS','HOURS','MINUTES','SECONDS'],schedule:'Wedding Schedule',scheduleSub:'A few special moments throughout the day',
+  events:['Guest Reception','Henna Night','Nikah Ceremony','Dinner','End of Celebration'],venue:'Hotel Qasr Setareha',venueText:'Kabul, Afghanistan · Wedding Reception Hall',
+  map:'GET DIRECTIONS ON GOOGLE MAPS',moments:'Love & Mercy: The Beautiful Bond',momentsLead:'A marriage flourishes through kindness, respect, and tranquility.',
+  quran:'“And among His signs is that He created for you spouses from among yourselves so that you may find comfort in them; and He has placed between you affection and mercy.”',
+  quranRef:'The Holy Quran, Surah Ar-Rum 30:21',
+  hadith:'“The best of you are those who are best to their families, and I am the best of you to my family.”',
+  hadithRef:'Prophet Muhammad ﷺ · Jamiʿ at-Tirmidhi 3895',
+  contact:'With love & gratitude',contactText:'For questions about the celebration, please contact the wedding organizer.',
+  music:'Play our song',pause:'Pause song',footer:'One beginning, a thousand memories',mapNote:'Open the map to see the wedding venue.'
+ }
+};
